@@ -19,10 +19,10 @@ Link naar Opbouw
 
 # Installatie
 ## Het programma
-Python programma korte beschrijving
+Er worden 2 python programma gerund. Het ene programma gebruikt de infrarood sensor en de camera om als er beweging is in de nestkast de video opname te starten en deze op te slaan in de owncloud. Het andere zal met de DHT11 de temperatuur meten en dit in een bestand zetten dat ook op de owncloud staat.
 
 ## File sharing
-Via owncloud 
+Owncloud is een open-source filesharing software zoals dropbox,onedrive. Via de duidelijke web interface is het makkelijk om de bestanden te bekijken en te downloaden. 
 
 ## Wifi netwerk
 Omdat de kans groot is dat de nestkast zich op een locatie bevindt waar geen wifi verbinding zal zijn gaan we zelf een wifi netwerk uitzenden. Om de bestanden te kunnen downloaden zal men dus met een laptop of dergelijke zich in de buurt van de nestkast moeten bevinden.
