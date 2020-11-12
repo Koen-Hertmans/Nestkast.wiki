@@ -24,7 +24,9 @@ Er worden 2 python programma gerund. Het ene programma gebruikt de infrarood sen
 [Link naar Programma](https://github.com/Koen-Hertmans/Nestkast/wiki/Programma)
 
 ## File sharing
-Owncloud is een open-source filesharing software zoals dropbox,onedrive. Via de duidelijke web interface is het makkelijk om de bestanden te bekijken en te downloaden. 
+Owncloud is een open-source filesharing software zoals dropbox,onedrive. Via de duidelijke web interface is het makkelijk om de bestanden te bekijken en te downloaden.
+
+[link naar File-Sharing](https://github.com/Koen-Hertmans/Nestkast/wiki/File-Sharing)
 
 ## Wifi netwerk
 Omdat de kans groot is dat de nestkast zich op een locatie bevindt waar geen wifi verbinding zal zijn gaan we zelf een wifi netwerk uitzenden. Om de bestanden te kunnen downloaden zal men dus met een laptop of dergelijke zich in de buurt van de nestkast moeten bevinden.
