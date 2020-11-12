@@ -4,5 +4,9 @@ De onderdelen worden verbonden aan de GPIO pins van de Raspberry Pi. De camera m
 
 Zet eerst je Rapsberry uit voor het connecteren van de camera. Op de poort is een klepje dat omhoog moet getrokken worden. Steek de kabel van de camera met de juiste kant in de poort en doe het klepje weer toe.
 ## Sensoren
-De sensors worden verbonden met de GPIO pins van Raspberry Pi
-![](https://www.raspberrypi.org/documentation/usage/gpio/images/GPIO-Pinout-Diagram-2.png)
+![](https://miro.medium.com/max/700/0*VsaGvGskvJa20hZa.png)
+
+De sensors worden verbonden met de GPIO pins van Raspberry Pi. De PIR sensor wordt verbonden met GPIO 4, de 2 DHT sensors met GPIO2 en GPIO3.
+## Schema
+
+[Bact to Home](https://github.com/Koen-Hertmans/Nestkast/wiki)
