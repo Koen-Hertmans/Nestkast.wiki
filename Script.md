@@ -7,4 +7,6 @@ Voor het script kan worden uitgevoerd moet men de bestanden op de raspberry zett
 `$ cd Nestkast/Files/Script/`\
 `$ sh startupscript.sh`\
 
-Het script gaat eerst controleren of alle modules geïnstalleerd zijn en de ontbrekende installeren dit kan even duren, zorg ervoor dat de Raspberry Pi internet verbinding heeft.
+Het script gaat eerst controleren of alle modules geïnstalleerd zijn en de ontbrekende installeren dit kan even duren, zorg ervoor dat de Raspberry Pi internet verbinding heeft. er wordt een user pi met wachtwoord rootroot aangemaakt voor mysql en een database genaamd VOGEL. Na het uitvoeren van het script moet owncloud geconfigureerd worden zoals beschreven in de pagina File-Sharing.
+
+[Back to Home](https://github.com/Koen-Hertmans/Nestkast/wiki)
