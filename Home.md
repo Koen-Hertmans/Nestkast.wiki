@@ -35,3 +35,5 @@ Omdat de kans groot is dat de nestkast zich op een locatie bevindt waar geen wif
 
 ## Script
 I.p.v. van de installatie manueel uit te voeren kan een script gerund worden dat automatisch alles configureert. Na het uitvoeren van het script moet alleen het owncloud account aangemaakt worden en de database gelinkt worden.
+
+[Link naar Script](https://github.com/Koen-Hertmans/Nestkast/wiki/Script)
