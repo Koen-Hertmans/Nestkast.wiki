@@ -84,4 +84,6 @@ Als externe opslag niet kan aangeduid worden moet men in de configuratie file va
 
 [Zie voorbeeld](https://github.com/Koen-Hertmans/Nestkast/blob/main/Files/Config/config.php)
 
+[Back to Home](https://github.com/Koen-Hertmans/Nestkast/wiki)
+
 
