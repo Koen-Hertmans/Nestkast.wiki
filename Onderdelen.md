@@ -19,3 +19,8 @@ De PIR (passive infrared sensor) detecteert beweging via infrarood signalen. We 
 ![](https://cdn-learn.adafruit.com/assets/assets/000/013/829/large1024/proximity_PIRbackLabeled.jpg?1390935476)
 
 De sensor heeft 2 oranje potentiemeters waarmee de sensitiviteit en de detectie tijd geregeld kunnen worden. Ok zijn er 2 modes repeatable en non-repeatable. Bij repeatable gaat de sensor naar hoog bij beweging en weer naar laag wanneer de tijd verlopen is die geregeld wordt door de potentiemeter. Bij non-repeatable gaat de sensor naar hoog bij beweging en pas laag als er geen beweging meer is. Deze modus gaan we gebruiken voor ons project. De retrigger setting jumper bepaald de modus op de foto staat hij momenteel in repeatable modus dus deze moet veranderd worden.
+### DHT11
+![](https://www.circuitbasics.com/wp-content/uploads/2015/12/DHT11-Pinout-for-three-pin-and-four-pin-types-2-1024x742.jpg)
+
+De DHT11 is een digitale temperatuur en vochtigheid sensor die werkt op 3-5V. Het gebruikt Single Wire Serial Communication om
+data door te sturen waardoor aansluiten zeer makkelijk is.
