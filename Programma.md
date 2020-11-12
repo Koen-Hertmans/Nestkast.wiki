@@ -39,7 +39,7 @@ Voeg de volgende lijnen op het einde van het bestand.
 	`python3 /home/pi/DOC/temp.py &`\
 `fi`\
 
-[Voorbeeld](Nestkast/Files/Script/.bashrc)
+[Voorbeeld](https://github.com/Koen-Hertmans/Nestkast/blob/main/Files/Script/.bashrc)
 
 Omdat dit script ook wordt uitgevoerd bij een ssh verbinding kijken we eerst of de python scripts al aan het draaien zijn. We starten de scripts ook in de achtergrond zodat we met een ssh nog andere aanpassingen kunnen doen zonder de scripts te moeten stoppen.
 
