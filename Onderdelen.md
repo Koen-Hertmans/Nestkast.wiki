@@ -25,4 +25,4 @@ De sensor heeft 2 oranje potentiemeters waarmee de sensitiviteit en de detectie 
 De DHT11 is een digitale temperatuur en vochtigheid sensor die werkt op 3-5V. Het gebruikt Single Wire Serial Communication om
 data door te sturen waardoor aansluiten zeer makkelijk is.
 
-[Back to main](https://github.com/Koen-Hertmans/Nestkast/wiki)
+[Back to Home](https://github.com/Koen-Hertmans/Nestkast/wiki)
