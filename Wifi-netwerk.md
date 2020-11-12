@@ -1,0 +1,1 @@
+Omdat de kans groot is dat de nestkast zich op een locatie bevindt waar geen wifi verbinding zal zijn gaan we zelf een wifi netwerk uitzenden. Om de bestanden te kunnen downloaden zal men dus met een laptop of dergelijke zich in de buurt van de nestkast moeten bevinden.
