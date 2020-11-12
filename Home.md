@@ -10,8 +10,7 @@ De vogelkast gaat zijn eigen netwerk uitzenden via wifi waarmee verbonden kan wo
 * Pi infrarood sensor
 * DHT11 temperatuur sensor
 
-Link naar sub pagina met informatie over de onderdelen
-
+[Link naar sub pagina met informatie over de onderdelen](https://github.com/Koen-Hertmans/Nestkast/wiki/Onderdelen)
 
 ## Opbouw
 Korte beschrijving hoe is de installatie opgebouwd (schema, ...)
