@@ -12,6 +12,7 @@ De vogelkast gaat zijn eigen netwerk uitzenden via wifi waarmee verbonden kan wo
 
 Link naar sub pagina met informatie over de onderdelen
 
+
 ## Opbouw
 Korte beschrijving hoe is de installatie opgebouwd (schema, ...)
 
