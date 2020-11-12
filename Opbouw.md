@@ -8,5 +8,6 @@ Zet eerst je Rapsberry uit voor het connecteren van de camera. Op de poort is ee
 
 De sensors worden verbonden met de GPIO pins van Raspberry Pi. De PIR sensor wordt verbonden met GPIO 4, de 2 DHT sensors met GPIO2 en GPIO3.
 ## Schema
+![](https://github.com/Koen-Hertmans/Nestkast/blob/main/Shema.PNG)
 
 [Bact to Home](https://github.com/Koen-Hertmans/Nestkast/wiki)
