@@ -21,7 +21,7 @@ De onderdelen worden verbonden aan de GPIO pins van de Raspberry Pi. De camera m
 ## Het programma
 Er worden 2 python programma gerund. Het ene programma gebruikt de infrarood sensor en de camera om als er beweging is in de nestkast de video opname te starten en deze op te slaan in de owncloud. Het andere zal met de DHT11 de temperatuur meten en dit in een bestand zetten dat ook op de owncloud staat.
 
-[Link naar Opbouw](https://github.com/Koen-Hertmans/Nestkast/wiki/Programma)
+[Link naar Programma](https://github.com/Koen-Hertmans/Nestkast/wiki/Programma)
 
 ## File sharing
 Owncloud is een open-source filesharing software zoals dropbox,onedrive. Via de duidelijke web interface is het makkelijk om de bestanden te bekijken en te downloaden. 
