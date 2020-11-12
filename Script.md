@@ -1,0 +1,10 @@
+I.p.v. van de installatie manueel uit te voeren kan een script gerund worden dat automatisch alles configureert. Na het uitvoeren van het script moet alleen het owncloud account aangemaakt worden en de database gelinkt worden.
+### Script
+Voor het script kan worden uitgevoerd moet men de bestanden op de raspberry zetten. Controleer dat de map met bestanden in de home folder staat anders gaat het script de bestanden niet vinden.
+
+`$ cd`
+`$ git clone https://github.com/Koen-Hertmans/Nestkast.git`
+`$ cd Nestkast/Files/Script/`
+`$ sh startupscript.sh`
+
+Het script gaat eerst controleren of alle modules geïnstalleerd zijn en de ontbrekende installeren dit kan even duren, zorg ervoor dat de Raspberry Pi internet verbinding heeft.
