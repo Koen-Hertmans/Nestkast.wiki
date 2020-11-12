@@ -25,7 +25,7 @@ Ga naar het einde van het bestand en plak de volgende lijnen
     `static ip_address=192.168.4.1/24`\
     `nohook wpa_supplicant`
 
-[Voorbeeld](Nestkast/Files/Config/dhcpcd.conf)
+[Voorbeeld](https://github.com/Koen-Hertmans/Nestkast/blob/main/Files/Config/dhcpcd.conf)
 
 Om zeker te zijn dat wifi niet geblokkeerd is doe het volgende
 
@@ -53,7 +53,7 @@ Bij adrress kan je de hostname van je website bepalen momenteel staat dit op vog
 `1 => '192.168.4.1',`\
 `),`\
 
-[Voorbeeld](Nestkast/Files/Config/config.php)
+[Voorbeeld](https://github.com/Koen-Hertmans/Nestkast/blob/main/Files/Config/config.php)
 
 Maak een hostapd config file aan en voeg het volgende toe
 
@@ -73,7 +73,7 @@ Maak een hostapd config file aan en voeg het volgende toe
 `wpa_pairwise=TKIP`\
 `rsn_pairwise=CCMP`
 
-[Voorbeeld](Nestkast/Files/Config/hostapd.conf)
+[Voorbeeld](https://github.com/Koen-Hertmans/Nestkast/blob/main/Files/Config/hostapd.conf)
 
 Bij ssid kan de naam van je accespoint bepaald worden, bij hw_mode kan de frequentie van het signaal bepaald worden.
 
