@@ -3,7 +3,7 @@
 De bedoeling van dit project is om een nestkast te maken die automatisch video-opnames maakt van de vogel die binnen zit.
 De vogelkast gaat zijn eigen netwerk uitzenden via wifi waarmee verbonden kan worden en via een fileserver met web interface kunnen de video's gedownload worden zodat deze bekeken kunnen worden. Ook wordt de temperatuur gemeten van zowel binnenin de nestkast als buiten.
 
-##  onderdelen
+## Onderdelen
 
 * Raspberry pi4
 * Camera module
