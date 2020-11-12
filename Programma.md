@@ -19,5 +19,28 @@ het script moet gerund worden met python3 i.p.v. gewoon python anders krijg je e
 
 ### Run bij Opstart
 
+Om de python scripts te runnen bij het starten gaan we lijnen toevoegen aan het .bashrc script dat wordt uitgevoerd bij het opstarten van de Raspberry Pi. Het .bashrc script bevindt zich in de home folder. We gaan ook in dit script ervoor zorgen dat de USB gemount is.
 
-  
+`$ cd`
+`$ nano .bashrc `
+
+Voeg de volgende lijnen op het einde van het bestand.
+
+`sudo mount /dev/sda1 /mnt/USBdrive`\
+
+`if ps -al | grep "python$" ; then`\
+	`echo "Already running"`\
+`else`\
+	`python /home/pi/DOC/video.py &`\
+`fi`\
+`if ps -al | grep "python3" ; then`\
+        `echo "Already running"`\
+`else`\
+	`python3 /home/pi/DOC/temp.py &`\
+`fi`\
+
+[Voorbeeld](Nestkast/Files/Script/.bashrc)
+
+Omdat dit script ook wordt uitgevoerd bij een ssh verbinding kijken we eerst of de python scripts al aan het draaien zijn. We starten de scripts ook in de achtergrond zodat we met een ssh nog andere aanpassingen kunnen doen zonder de scripts te moeten stoppen.
+
+[Back to Home](https://github.com/Koen-Hertmans/Nestkast/wiki)  
