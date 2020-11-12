@@ -1,9 +1,9 @@
-Owncloud is een open-source filesharing software zoals dropbox,onedrive. Via de duidelijke web interface is het makkelijk om de bestanden te bekijken en te downloaden. 
+``Owncloud is een open-source filesharing software zoals dropbox,onedrive. Via de duidelijke web interface is het makkelijk om de bestanden te bekijken en te downloaden. 
 ### Owncloud Installatie
 
 Eerst moet apache2 geïnstalleerd worden.
 
-$ sudo apt-get installapache2
+`$ sudo apt-get installapache2`
 
 Installeer ook de nodige php modules voor owncloud met apt-get install
 
@@ -25,44 +25,44 @@ Required:
 
 Herstart apache na het installeren van de modules
 
-$ sudo service apache2 restart
+`$ sudo service apache2 restart`
 
 Haal de nodige bestanden van de owncloud website met
 
-$ sudo wget https://download.owncloud.org/community/owncloud-latest.tar.bz2
+`$ sudo wget https://download.owncloud.org/community/owncloud-latest.tar.bz2`
 
 Pak deze map uit met 
 
-$ sudo tar -xvf owncloud-latest.tar.bz2
+`$ sudo tar -xvf owncloud-latest.tar.bz2`
 
 Verplaatst de uitgepakte owncloud folder naar /var/www/html
 
-$ mv owncloud /var/www/html
+`$ mv owncloud /var/www/html`
 
 Verander de eigenaar van deze map met chown
 
-$ sudo chown _R www-data:www /var/www/html
+`$ sudo chown _R www-data:www /var/www/html`
 
 Ook moet een database aangemaakt worden voor het gebruik van owncloud. Installeer mysql met.
 
-$ sudo apt install mariadb-server
+`$ sudo apt install mariadb-server`
 
 Open mysql
 
-$ mysql -u root -p
+`$ mysql -u root -p`
 
 Maak een nieuwe user aan
 
-$ CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
+`$ CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';`
 
 Maak een database
 
-$ CREATE DATABASE `database_name`;
+`$ CREATE DATABASE `database_name`;`
 
 Geef de aangemaakte user rechten op deze database
 
-$ GRANT ALL PRIVILEGES ON database_name.* TO 'newuser'@'localhost';
-$ FLUSH PRIVILEGES;
+`$ GRANT ALL PRIVILEGES ON database_name.* TO 'newuser'@'localhost';`
+`$ FLUSH PRIVILEGES;`
 
 Als de database is aangemaakt en we gaan surfen naar het ip adres van de raspberry pi zouden we dit scherm moeten zien.
 
@@ -80,7 +80,7 @@ Om de data van een USB-stick te tonen in de owncloud moeten we een externe opsla
 Vul de naam in bij folder name en in configuration de locatie van de USB.
 Als externe opslag niet kan aangeduid worden moet men in de configuratie file van owncloud deze lijn toevoegen.
 
-'files_external_allow_create_new_local' => 'true',
+`'files_external_allow_create_new_local' => 'true',`
 
 [Zie voorbeeld](https://github.com/Koen-Hertmans/Nestkast/blob/main/Files/Config/config.php)
 
