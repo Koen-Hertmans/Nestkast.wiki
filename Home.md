@@ -13,9 +13,9 @@ De vogelkast gaat zijn eigen netwerk uitzenden via wifi waarmee verbonden kan wo
 [Link naar sub pagina met informatie over de onderdelen](https://github.com/Koen-Hertmans/Nestkast/wiki/Onderdelen)
 
 ## Opbouw
-Korte beschrijving hoe is de installatie opgebouwd (schema, ...)
+De onderdelen worden verbonden aan de GPIO pins van de Raspberry Pi. De camera module wordt verbonden aan de camera poort op de Raspberry Pi.  
 
-Link naar Opbouw
+[Link naar Opbouw](https://github.com/Koen-Hertmans/Nestkast/wiki/Opbouw)
 
 # Installatie
 ## Het programma
